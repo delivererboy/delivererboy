@@ -1,1 +1,1 @@
-![](https://delivererboy.neocities.org/cutethings.png)
+![](https://delivererboy.neocities.org/thrng.png)
