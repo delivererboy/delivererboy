@@ -15,3 +15,9 @@
 </div>
 
 ![](https://delivererboy.neocities.org/Untitled177_20270101201914.png)
+
+<div align="center">
+
+[![Hits](https://hits.sh/github.com/delivererboy.svg?style=plastic&label=coreflames&color=555555&labelColor=ffffff)](https://hits.sh/github.com/delivererboy/)
+
+</div>
