@@ -7,3 +7,9 @@
 </div>
 
 ![](https://delivererboy.neocities.org/newthrn.png)
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Kings&size=18&pause=1000&color=C2C2C2&multiline=true&repeat=false&width=430&lines=Together%2C+let%E2%80%99s+prove%E2%80%A6+that+we%E2%80%99re+enough+to+transcend;the+prophesized+fate+.+)](https://git.io/typing-svg)
+
+</div>
