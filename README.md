@@ -1,1 +1,7 @@
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Kings&size=18&pause=1000&color=C2C2C2&repeat=false&width=435&lines=I+just+wanted+to+request+that+you+witness+the+Era+Nova+with+me+.)](https://git.io/typing-svg)
+
+</div>
+
 ![](https://delivererboy.neocities.org/newthrn.png)
